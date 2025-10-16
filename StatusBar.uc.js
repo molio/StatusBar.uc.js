@@ -1,6 +1,6 @@
 // ==UserScript==
 // @name            StatusBar.uc.js
-// @description     状态栏
+// @description     ステータスバー
 // @license         MIT License
 // @compatibility   Firefox 137
 // @version         0.0.5
@@ -8,11 +8,11 @@
 // @include         chrome://browser/content/browser.xul
 // @include         chrome://browser/content/browser.xhtml
 // @homepageURL     https://github.com/benzBrake/FirefoxCustomize/tree/master/userChromeJS
-// @note            0.0.5 移除 0.0.2 引入的 TabMixPlus 兼容代码
-// @note            0.0.4 Fx139, 修复 call to Function() blocked by CSP
+// @note            0.0.5 0.0.2 で導入された TabMixPlus 互換性コードを削除
+// @note            0.0.4 Fx139, CSPによってブロックされたFunction() の呼び出しを修正
 // @note            0.0.3 fx137
-// @note            0.0.2 修正启用 TabMixPlus 扩展后看不见状态栏
-// @note            参考自 Floorp 浏览器的状态栏脚本を参考にした
+// @note            0.0.2 TabMixPlus アドオンを有効にした場合ステータスバーが表示されない問題を修正
+// @note            Floorp ブラウザのステータスバースクリプトを参考に作成
 // ==/UserScript==
 (function (css) {
     const Services = globalThis.Services || Cu.import("resource://gre/modules/Services.jsm").Services;
